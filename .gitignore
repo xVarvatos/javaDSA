@@ -1,5 +1,7 @@
 # Ignore compiled Java files
 *.class
+*.exe
+
 
 # Ignore build folders
 bin/
