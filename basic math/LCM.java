@@ -1,3 +1,6 @@
+// You are given two integers n1 and n2. You need find the Lowest Common Multiple (LCM) of the two given numbers. Return the LCM of the two numbers.
+
+// The Lowest Common Multiple (LCM) of two integers is the lowest positive integer that is divisible by both the integers.
 public class LCM {
     public static int LCM(int n1, int n2){
         int LCM = (n1 / EuAlGCD(n1, n2)) * n2;
