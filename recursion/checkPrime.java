@@ -2,7 +2,7 @@ package recursion;
 
 public class checkPrime {
     public static boolean checkPrime(int n){
-        if(n==1){
+        if(n<=1){
             return false;
         }else{
             for(int i =2; i<n;i++){
