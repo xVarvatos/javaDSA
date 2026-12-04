@@ -40,25 +40,32 @@ This repository documents my progress as I solve problems, understand core conce
  - check if the array is sorted
  - reverse an array
 
-### 3. Recursion
-- Sum of First N Natural Numbers
-- Sum of Array Elements
-- More problems coming soon...
+### 3. Recursion & Problem Solving
+- Sum of first N natural numbers (Recursion)
+- Sum of array elements (Recursion)
+- Reverse String (Two Pointers)
+- Palindrome String (Two Pointers)
+- Check Prime Number
+- Reverse Array (Two Pointers)
+- Check if Array is Sorted
+- Add Digits
+- Fibonacci Number (Recursion)
 
 ## 📂 Repository Structure
 
 ```text
 dsa-journey/
 │
+├── basic array/
+    ├── sum of array elements
+│   ├── check for odd numbers in array
+│   └── ...
+│ 
 ├── basic math/
 │   ├── CountDigits.java
 │   ├── ReverseNumber.java
 │   └── ...
 │
-├── basic array/
-    ├── sum of array elements
-│   ├── check for odd numbers in array
-│   └── ...
 ├── recursion/
 │   ├── sumOfN.java
 │   ├── sumOfArray.java
