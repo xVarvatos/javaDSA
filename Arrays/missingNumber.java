@@ -2,6 +2,7 @@ package Arrays;
 
 public class missingNumber {
     public static int missingNumber(int[] nums){
+        //Sum method
         int expectedSum =0;
         int actualSum = 0;
         for(int i = 0; i<=nums.length;i++){
