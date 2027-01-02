@@ -19,7 +19,6 @@ public class pascalsTriangleComplete {
             }
             newRow.add(1);
             triangle.add(newRow);
-            System.out.println();
         }
         return triangle;
         
